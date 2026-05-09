@@ -1,0 +1,41 @@
+.env
+__pycache__/
+*.pyc
+chroma_db/
+docs/
+.venv/
+venv/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+
+# Databases / vector stores
+chroma_db/
+
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

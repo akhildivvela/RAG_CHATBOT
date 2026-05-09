@@ -1,0 +1,33 @@
+pip install -r requirements.txt
+copy .env.example .env
+python ingest.py .\docs
+python -m uvicorn api:app --reload
+
+
+
+
+
+
+cd frontend
+npm install
+npm run dev
+
+
+
+
+
+
+
+Upload or place your files in the docs folder at:
+
+C:\Users\Akhil Divvela\Desktop\Github\rag_chatbot\docs
+
+Supported file types:
+
+.pdf
+.md
+.txt
+
+ after adding files at that place run this
+python ingest.py .\docs
+
